@@ -33,7 +33,7 @@ Modul ini disusun oleh Tim Scientific Committee Schematics National Programming 
 * Array
 * String
 
-### [Modul 5 - Fungsi & Rekursi](https://github.com/schematics-npc-2024/modul-road-to-npc-2024/wiki/Modul-5-%E2%80%90-Fungsi-&-Rekursi)
+### [Modul 5 - Fungsi & Rekursi](https://github.com/schematics-npc-2025/modul-road-to-npc-2025/wiki/Modul-5-%E2%80%90-Fungsi-&-Rekursi)
 * Fungsi
 * Fungsi Rekursif
 
