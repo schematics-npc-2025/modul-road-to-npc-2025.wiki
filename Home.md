@@ -38,7 +38,7 @@ Modul ini disusun oleh Tim Scientific Committee Schematics National Programming 
 * Fungsi Rekursif
 
 
-### [Modul 6 - Matematika & Teori Bilangan](https://github.com/schematics-npc-2024/modul-road-to-npc-2024/wiki/Modul-6-%E2%80%90-Matematika-&-Teori-Bilangan)
+### [Modul 6 - Matematika & Teori Bilangan](https://github.com/schematics-npc-2025/modul-road-to-npc-2025/wiki/Modul-6-%E2%80%90-Matematika-&-Teori-Bilangan)
 * Aritmatika Modular
 * Bilangan Prima
 * FPB
