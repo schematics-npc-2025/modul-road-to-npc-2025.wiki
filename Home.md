@@ -44,7 +44,7 @@ Modul ini disusun oleh Tim Scientific Committee Schematics National Programming 
 * FPB
 * KPK
 
-### [Modul 7 - Struktur Data](https://github.com/schematics-npc-2024/modul-road-to-npc-2024/wiki/Modul-7---Struktur-Data)
+### [Modul 7 - Struktur Data](https://github.com/schematics-npc-2025/modul-road-to-npc-2025/wiki/Modul-7-%E2%80%90-Struktur-Data)
 * Array
 * Vector
 * Stack
