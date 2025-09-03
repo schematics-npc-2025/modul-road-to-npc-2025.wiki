@@ -57,7 +57,7 @@ Uji keprimaan adalah proses untuk menentukan apakah suatu bilangan bulat, misaln
 
    Cara uji yang pertama ini memiliki kompleksitas _O(n)_
 
-2. Memanfaatkan observasi sehingga mengecek dengan iterasi hingga $\sqrt{_N}$
+2. Melakukan iterasi hingga $\sqrt{_N}$
 
    Terdapat cara yang lebih efektif ketimbang cara dengan kompleksitas _0(N)_ diatas, yakni dengan memanfaatkan observasi bahwa jika _N_ = a $\times$ b, dan a $\leq$ b, maka a $\leq$ $\sqrt{_N}$ dan b $\geq$ $\sqrt{_N}$. Dengan memanfaatkan observasi ini, hanya diperlukan pemeriksaan hingga $\sqrt{_N}$ sehingga kompleksitas waktunya adalah _O($`\sqrt{_N}`$)_.
 
