@@ -237,6 +237,10 @@ Array juga sama seperti variabel, perlu dideklarasikan terlebih dahulu sebelum b
 ```
 tipe_data identifier_array[size];
 ```
+Misalkan, potongan kode berikut mendeklarasikan array integer bernama arr dan berukuran 5.
+```c
+int arr[5];
+```
 
 ## Inisialisasi Array
 
@@ -244,6 +248,10 @@ Kita juga bisa menginisialisasi elemen-elemen pada array setelah dideklarasikan.
 
 ```
 tipe_data identifier_array[size] = {elem1, elem2, elem3, ....}
+```
+Potongan kode berikut menginisialisasi array arr dengan beberapa nilai.
+```c
+int arr[5] = {2, 4, 8, 12, 16};
 ```
 
 ## Mengakses Array
